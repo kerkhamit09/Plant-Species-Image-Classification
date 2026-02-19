@@ -86,3 +86,21 @@ Learning Rate: 0.001<br>
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4beac410-305e-4401-a619-1c1c20f72bb6" />
 
 
+
+# Export the Model
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0bc48e50-d9e4-494a-811c-0e2536877c88" />
+
+
+# Reflection Questions:
+
+Answer the following questions based on your experience:
+1. How did the number of images per class affect your model’s accuracy?
+Answer: The number of images per class improved the model’s accuracy because having 250 balanced images for each of the 20 plant species helped the model learn consistent features while reducing class bias, though increasing the dataset further could still improve generalization.
+2. Which plant species were most commonly misclassified and why?
+Answer: The most commonly misclassified species were visually similar plants such as Cherry Blossom and Cherry Fruit trees, Apricot and Nectarine trees, and sometimes Mangroves and Rain Trees, mainly because they share similar leaf shapes, textures, and overall structure.
+3. How did changing the epochs, batch size, or learning rate affect the training results?
+Answer: Increasing the epochs improved learning up to around 50 before risking overfitting, a batch size of 16 provided a good balance between stability and efficiency, and a learning rate of 0.001 allowed steady convergence without unstable training.
+4. What challenges did you encounter during dataset collection and labeling?
+Answer: The main challenges during dataset collection and labeling included finding diverse and high-quality images, dealing with visually similar species, correcting mislabeled images, and managing variations in lighting, angles, and backgrounds.
+5. If you were to improve your model, what specific changes would you make and why?
+Answer: To improve the model, I would increase the dataset size, apply stronger data augmentation, fine-tune deeper layers of the network, improve image quality control, and conduct more real-world testing to enhance accuracy and robustness.
